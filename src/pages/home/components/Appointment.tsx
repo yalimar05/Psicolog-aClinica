@@ -18,12 +18,12 @@ const Appointment = () => {
           {/* Información de la primera sesión */}
           <div className="rounded-2xl p-8" style={{backgroundColor: '#f8f9fa', border: '2px solid #AFAA2C'}}>
             <div className="flex items-center mb-6">
-              <div className="w-12 h-12 rounded-full flex items-center justify-center mr-4" style={{backgroundColor: '#678E2A'}}>
+              <div className="w-12 h-12 rounded-full flex items-center justify-center mr-4" style={{backgroundColor: '#25D366'}}>
                 <div className="w-6 h-6 flex items-center justify-center">
                   <i className="ri-time-line text-white text-lg"></i>
                 </div>
               </div>
-              <h4 className="text-2xl font-bold" style={{color: '#678E2A'}}>
+              <h4 className="text-2xl font-bold" style={{color: '#25D366'}}>
                 Primera Sesión de Contacto
               </h4>
             </div>
@@ -31,7 +31,7 @@ const Appointment = () => {
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="w-6 h-6 flex items-center justify-center mr-3 mt-1">
-                  <i className="ri-clock-line" style={{color: '#678E2A'}}></i>
+                  <i className="ri-clock-line" style={{color: '#25D366'}}></i>
                 </div>
                 <div>
                   <h5 className="font-semibold text-gray-800 mb-2">15 minutos gratuitos</h5>
@@ -43,7 +43,7 @@ const Appointment = () => {
               
               <div className="flex items-start">
                 <div className="w-6 h-6 flex items-center justify-center mr-3 mt-1">
-                  <i className="ri-heart-line" style={{color: '#678E2A'}}></i>
+                  <i className="ri-heart-line" style={{color: '#25D366'}}></i>
                 </div>
                 <div>
                   <h5 className="font-semibold text-gray-800 mb-2">Conoce mi metodología</h5>
@@ -55,7 +55,7 @@ const Appointment = () => {
               
               <div className="flex items-start">
                 <div className="w-6 h-6 flex items-center justify-center mr-3 mt-1">
-                  <i className="ri-user-heart-line" style={{color: '#678E2A'}}></i>
+                  <i className="ri-user-heart-line" style={{color: '#25D366'}}></i>
                 </div>
                 <div>
                   <h5 className="font-semibold text-gray-800 mb-2">Evaluación inicial</h5>
@@ -66,7 +66,7 @@ const Appointment = () => {
               </div>
               
               <div className="bg-white rounded-xl p-6" style={{border: '1px solid #AFAA2C'}}>
-                <p className="font-medium text-center" style={{color: '#678E2A'}}>
+                <p className="font-medium text-center" style={{color: '#25D366'}}>
                   "Mi objetivo es crear un espacio seguro donde te sientas cómodo/a para comenzar tu proceso de crecimiento personal."
                 </p>
               </div>
