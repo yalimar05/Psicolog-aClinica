@@ -6,7 +6,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Contact Info */}
           <div>
-            <h3 className="text-xl font-bold mb-4 text-[#678E2A]">Contacto</h3>
+            <h3 className="text-xl font-bold mb-4 text-[#25D366]">Contacto</h3>
             <div className="space-y-3">
               <div className="flex items-center">
                 <div className="w-5 h-5 flex items-center justify-center mr-3">
@@ -31,7 +31,7 @@ const Footer = () => {
 
           {/* Social Media */}
           <div>
-            <h3 className="text-xl font-bold mb-4 text-[#678E2A]">Síguenos</h3>
+            <h3 className="text-xl font-bold mb-4 text-[#25D366]">Síguenos</h3>
             <div className="flex space-x-4">
               <a 
                 href="https://www.facebook.com/p/Psic%C3%B3loga-Yalimar-Ruiz-61556529202347/" 
