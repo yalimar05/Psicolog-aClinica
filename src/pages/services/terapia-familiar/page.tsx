@@ -26,7 +26,7 @@ const TerapiaFamiliarPage = () => {
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-[#678E2A]/80"></div>
+        <div className="absolute inset-0 bg-[#25D366]/80"></div>
         
         {/* Content */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-12">
@@ -87,7 +87,7 @@ const TerapiaFamiliarPage = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-time-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Duración</h3>
@@ -98,7 +98,7 @@ const TerapiaFamiliarPage = () => {
             </div>
 
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-group-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Participantes</h3>
@@ -109,7 +109,7 @@ const TerapiaFamiliarPage = () => {
             </div>
 
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-heart-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Beneficios</h3>
@@ -120,7 +120,7 @@ const TerapiaFamiliarPage = () => {
             </div>
 
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-shield-check-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Confidencialidad</h3>
@@ -131,7 +131,7 @@ const TerapiaFamiliarPage = () => {
             </div>
 
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-calendar-check-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Flexibilidad</h3>
@@ -142,7 +142,7 @@ const TerapiaFamiliarPage = () => {
             </div>
 
             <div className="bg-white rounded-xl p-6 shadow-lg">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center mb-4">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center mb-4">
                 <i className="ri-star-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Resultados</h3>
@@ -157,7 +157,7 @@ const TerapiaFamiliarPage = () => {
           <div className="text-center mt-12">
             <button
               onClick={scrollToCalendar}
-              className="bg-[#678E2A] text-white px-8 py-3 rounded-lg hover:bg-[#5a7a24] transition-colors font-semibold whitespace-nowrap"
+              className="bg-[#25D366] text-white px-8 py-3 rounded-lg hover:bg-[#1EBE5D] transition-colors font-semibold whitespace-nowrap"
             >
               Volver al Calendario de Reservas
             </button>
