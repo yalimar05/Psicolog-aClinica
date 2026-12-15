@@ -19,7 +19,7 @@ const Hero = () => {
         backgroundPosition: 'center'
       }}
     >
-      <div className="absolute inset-0 bg-gradient-to-r from-[#678E2A]/80 to-[#678E2A]/80"></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[#25D366]/80 to-[#25D366]/80"></div>
       
       <div className="relative z-10 w-full px-6 lg:px-12 items-center">
         <div className="max-w-6xl mx-auto items-center flex flex-col gap-12 lg:gap-24 py-20">
@@ -66,7 +66,7 @@ Comienza tu proceso con atención clínica, confidencial y personalizada.       
             
             <button 
               onClick={scrollToAppointment}
-              className="bg-white text-[#678E2A] px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl cursor-pointer whitespace-nowrap"
+              className="bg-white text-[#25D366] px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl cursor-pointer whitespace-nowrap"
             >
               Agenda tu Primera Cita
             </button>
