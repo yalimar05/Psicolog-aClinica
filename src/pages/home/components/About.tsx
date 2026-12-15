@@ -19,7 +19,7 @@ const About = () => {
                 alt="Dra. Yalimar Ruiz - Psicóloga Clínica"
                 className="w-full rounded-2xl shadow-2xl object-cover object-top"
               />
-              <div className="absolute -bottom-6 -right-6 bg-green-700 text-white p-6 rounded-2xl shadow-xl" style={{backgroundColor: '#678E2A'}}>
+              <div className="absolute -bottom-6 -right-6 bg-green-700 text-white p-6 rounded-2xl shadow-xl" style={{backgroundColor: '#25D366'}}>
                 <div className="text-center">
                   <div className="text-2xl font-bold">8+</div>
                   <div className="text-sm">Años de experiencia</div>
@@ -34,7 +34,7 @@ const About = () => {
               <h4 className="text-3xl font-bold text-gray-800 mb-4">
                 Dra. Yalimar Ruiz
               </h4>
-              <p className="text-xl font-medium mb-6" style={{color: '#678E2A'}}>
+              <p className="text-xl font-medium mb-6" style={{color: '#25D366'}}>
                 Psicóloga Clínica
               </p>
               
@@ -70,7 +70,7 @@ Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a 
                     <span 
                       key={index}
                       className="px-4 py-2 rounded-full text-sm font-medium text-white"
-                      style={{backgroundColor: '#678E2A'}}
+                      style={{backgroundColor: '#25D366'}}
                     >
                       {specialty}
                     </span>
@@ -80,11 +80,11 @@ Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a 
             </div>
 
             {/* Quote */}
-            <div className="bg-white rounded-xl p-6 shadow-lg border-l-4" style={{borderLeftColor: '#678E2A'}}>
+            <div className="bg-white rounded-xl p-6 shadow-lg border-l-4" style={{borderLeftColor: '#25D366'}}>
               <p className="text-gray-700 italic text-lg mb-4">
                  “TU SALUD MENTAL TAMBIÉN MERECE UN ESPACIO”
               </p>
-              <p className="font-semibold" style={{color: '#678E2A'}}>- Dra. Yalimar Ruiz</p>
+              <p className="font-semibold" style={{color: '#25D366'}}>- Dra. Yalimar Ruiz</p>
             </div>
           </div>
         </div>
