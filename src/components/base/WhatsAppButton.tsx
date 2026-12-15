@@ -10,7 +10,7 @@ const handleWhatsAppClick = () => {
   return (
     <button
       onClick={handleWhatsAppClick}
-      className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-md transition-all duration-300 hover:scale-110 z-50"
+      className="fixed bottom-6 right-6 bg-[#25D366] hover:bg-[#1EBE5D] text-white p-4 rounded-full shadow-md transition-all duration-300 hover:scale-110 z-50"
       style={{
         border: '1.5px solid white',
         boxShadow: '0 4px 12px rgba(0, 0, 0, 0.1)'
