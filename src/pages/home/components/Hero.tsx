@@ -1,4 +1,3 @@
-
 const Hero = () => {
   const scrollToAppointment = () => {
     const element = document.getElementById('agenda-cita');
@@ -7,42 +6,39 @@ const Hero = () => {
     }
   };
 
-
-
   return (
-    <section 
-      id="sobre-mi" 
+    <section
+      id="sobre-mi"
       className="relative min-h-screen flex items-center justify-center"
       style={{
-        backgroundImage: `url('/sala.jpg')`,
+        backgroundImage: `url('/consultorio-terapia.webp')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}
     >
-      <div className="absolute inset-0" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}></div>
-      
+      <div className="absolute inset-0" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.92), rgba(14,92,51,0.78) 55%, rgba(18,140,74,0.58))'}}></div>
+
       <div className="relative z-10 w-full px-6 lg:px-12 items-center">
         <div className="max-w-6xl mx-auto items-center flex flex-col gap-12 lg:gap-24 py-20">
           <div className="text-center lg:text-left lg:max-w-2xl">
-            <h2 
+            <h2
               className="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight"
               style={{ textShadow: '0 2px 4px rgba(0, 0, 0, 0.3)' }}
             >
-              Cuidar de ti es el inicio de todo
+              Cuidarte es la forma más bonita de quererte
             </h2>
-            
-            <p 
+            <p
               className="text-xl text-white mb-8 leading-relaxed"
               style={{ textShadow: '0 1px 3px rgba(0, 0, 0, 0.3)' }}
             >
-Comienza tu proceso con atención clínica, confidencial y personalizada.            </p>
-            
+              Terapia en español, estés donde estés. Online y presencial en Ciudad de México.
+            </p>
             <div className="flex flex-col sm:flex-row items-center gap-4 mb-8">
               <div className="flex items-center text-white">
                 <div className="w-5 h-5 flex items-center justify-center mr-3">
                   <i className="ri-computer-line text-lg"></i>
                 </div>
-                <span 
+                <span
                   onClick={scrollToAppointment}
                   className="font-medium cursor-pointer"
                   style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.3)' }}
@@ -54,7 +50,7 @@ Comienza tu proceso con atención clínica, confidencial y personalizada.       
                 <div className="w-5 h-5 flex items-center justify-center mr-3">
                   <i className="ri-building-line text-lg"></i>
                 </div>
-                <span 
+                <span
                   onClick={scrollToAppointment}
                   className="font-medium cursor-pointer"
                   style={{ textShadow: '0 1px 2px rgba(0, 0, 0, 0.3)' }}
@@ -63,12 +59,11 @@ Comienza tu proceso con atención clínica, confidencial y personalizada.       
                 </span>
               </div>
             </div>
-            
-            <button 
+            <button
               onClick={scrollToAppointment}
-              className="bg-[#25D366] text-white hover:bg-[#1EBE5D] px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl cursor-pointer whitespace-nowrap"
+              className="bg-[#25D366] text-white hover:bg-[#1EBE5D] px-8 py-4 rounded-full text-lg font-semibold shadow-lg transition-all duration-300"
             >
-              Agenda tu Primera Cita
+              Agenda tu sesión de contacto gratuita de 15 minutos
             </button>
           </div>
         </div>
