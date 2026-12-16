@@ -20,13 +20,13 @@ interface Session {
 }
 
 const CustomH2 = ({ children }: { children: ReactNode }) => (
-  <h2 className="text-3xl font-bold text-[#678E2A] mt-12 mb-6 border-l-4 border-[#AFAA2C] pl-4">
+  <h2 className="text-3xl font-bold text-[#25D366] mt-12 mb-6 border-l-4 border-[#AFAA2C] pl-4">
     {children}
   </h2>
 );
 
 const CustomH3 = ({ children }: { children: ReactNode }) => (
-  <h3 className="text-2xl font-bold text-[#678E2A] mt-8 mb-4">
+  <h3 className="text-2xl font-bold text-[#25D366] mt-8 mb-4">
     {children}
   </h3>
 );
@@ -45,7 +45,7 @@ const CustomUl = ({ children }: { children: ReactNode }) => (
 
 const CustomLi = ({ children }: { children: ReactNode }) => (
   <li className="flex items-start">
-    <span className="flex-shrink-0 w-6 h-6 bg-[#678E2A] text-white rounded-full flex items-center justify-center mr-4 mt-1">
+    <span className="flex-shrink-0 w-6 h-6 bg-[#25D366] text-white rounded-full flex items-center justify-center mr-4 mt-1">
       <i className="ri-check-line"></i>
     </span>
     <span className="text-gray-700">{children}</span>
@@ -53,13 +53,13 @@ const CustomLi = ({ children }: { children: ReactNode }) => (
 );
 
 const CustomBlockquote = ({ children }: { children: ReactNode }) => (
-  <blockquote className="my-8 p-6 bg-gradient-to-br from-[#678E2A]/10 to-[#AFAA2C]/10 border-l-4 border-[#AFAA2C] rounded-r-lg italic">
+  <blockquote className="my-8 p-6 bg-gradient-to-br from-[#25D366]/10 to-[#AFAA2C]/10 border-l-4 border-[#AFAA2C] rounded-r-lg italic">
     <p className="text-gray-600 text-lg font-medium">{children}</p>
   </blockquote>
 );
 
 const CustomStrong = ({ children }: { children: ReactNode }) => (
-  <strong className="font-semibold text-[#678E2A]">
+  <strong className="font-semibold text-[#25D366]">
     {children}
   </strong>
 );
@@ -112,7 +112,7 @@ const SessionDetail = () => {
           backgroundImage: `url('${session.image}')`
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[#678E2A]/90 to-[#678E2A]/80"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#25D366]/90 to-[#25D366]/80"></div>
         <div className="relative max-w-4xl mx-auto px-6 lg:px-12 text-center text-white">
           <span className="inline-block bg-white/20 backdrop-blur-sm text-white px-5 py-2 rounded-full text-sm font-semibold mb-6">
             {session.category}
@@ -134,11 +134,11 @@ const SessionDetail = () => {
             <span className="flex items-center gap-2">
             </span>
             <span className="flex items-center gap-2">
-              <i className="ri-time-line text-[#678E2A]"></i>
+              <i className="ri-time-line text-[#25D366]"></i>
               {session.readTime}
             </span>
             <span className="flex items-center gap-2">
-              <i className="ri-user-heart-line text-[#678E2A]"></i>
+              <i className="ri-user-heart-line text-[#25D366]"></i>
               Yalimar Ruiz
             </span>
           </div>
@@ -146,7 +146,7 @@ const SessionDetail = () => {
           {/* Markdown Content */}
           {loading ? (
             <div className="flex items-center justify-center py-20">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#678E2A]"></div>
+              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#25D366]"></div>
             </div>
           ) : (
             <div className="prose prose-lg max-w-none">
@@ -167,13 +167,13 @@ const SessionDetail = () => {
           )}
 
           {/* CTA Box */}
-          <div className="bg-gradient-to-br from-[#678E2A]/10 to-[#AFAA2C]/10 p-8 lg:p-10 rounded-2xl mt-16 border-2 border-[#678E2A]/20">
+          <div className="bg-gradient-to-br from-[#25D366]/10 to-[#AFAA2C]/10 p-8 lg:p-10 rounded-2xl mt-16 border-2 border-[#25D366]/20">
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 bg-[#678E2A] rounded-full flex items-center justify-center flex-shrink-0">
+              <div className="w-12 h-12 bg-[#25D366] rounded-full flex items-center justify-center flex-shrink-0">
                 <i className="ri-heart-pulse-line text-2xl text-white"></i>
               </div>
               <div>
-                <h3 className="text-2xl font-bold text-[#678E2A] mb-3">
+                <h3 className="text-2xl font-bold text-[#25D366] mb-3">
                   ¿Te identificaste con este tema?
                 </h3>
                 <p className="text-gray-700 leading-relaxed mb-6">
@@ -183,7 +183,7 @@ const SessionDetail = () => {
                 </p>
                 <button 
                   onClick={() => navigate('/agenda-cita')}
-                  className="bg-[#678E2A] text-white px-8 py-4 rounded-full hover:bg-[#5a7a24] hover:shadow-lg transition-all duration-300 cursor-pointer inline-flex items-center gap-2 font-semibold"
+                  className="bg-[#25D366] text-white px-8 py-4 rounded-full hover:bg-[#1EBE5D] hover:shadow-lg transition-all duration-300 cursor-pointer inline-flex items-center gap-2 font-semibold"
                 >
                   <i className="ri-calendar-check-line text-xl"></i>
                   Agenda tu Primera Sesión
@@ -197,7 +197,7 @@ const SessionDetail = () => {
             {previousSession ? (
               <button 
                 onClick={() => navigate(`/blog/${previousSession.slug}`)}
-                className="flex items-center gap-2 text-[#678E2A] hover:text-[#5a7a24] transition-colors cursor-pointer group"
+                className="flex items-center gap-2 text-[#25D366] hover:text-[#1EBE5D] transition-colors cursor-pointer group"
               >
                 <i className="ri-arrow-left-line group-hover:-translate-x-1 transition-transform"></i>
                 <div className="text-left">
@@ -211,7 +211,7 @@ const SessionDetail = () => {
             
             <button 
               onClick={() => navigate('/blog')}
-              className="text-gray-600 hover:text-[#678E2A] transition-colors cursor-pointer font-medium"
+              className="text-gray-600 hover:text-[#25D366] transition-colors cursor-pointer font-medium"
             >
               Ver todos los temas
             </button>
@@ -219,7 +219,7 @@ const SessionDetail = () => {
             {nextSession ? (
               <button 
                 onClick={() => navigate(`/blog/${nextSession.slug}`)}
-                className="flex items-center gap-2 text-[#678E2A] hover:text-[#5a7a24] transition-colors cursor-pointer group"
+                className="flex items-center gap-2 text-[#25D366] hover:text-[#1EBE5D] transition-colors cursor-pointer group"
               >
                 <div className="text-right">
                   <div className="text-xs text-gray-500">Siguiente tema</div>
