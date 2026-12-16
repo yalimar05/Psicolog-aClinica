@@ -26,7 +26,7 @@ const TerapiaParejaPage = () => {
         }}
       >
         {/* Overlay */}
-        <div className="absolute inset-0 bg-[#25D366]/80"></div>
+        <div className="absolute inset-0" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}></div>
         
         {/* Content */}
         <div className="relative z-10 max-w-6xl mx-auto px-6 lg:px-12">
