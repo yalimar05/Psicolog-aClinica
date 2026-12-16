@@ -71,7 +71,7 @@ const ServicesPage = () => {
                   onClick={() => handleServiceClick(service.route)}
                 >
                   {/* Base overlay - más opaco */}
-                  <div className="absolute inset-0 bg-[#25D366]/60"></div>
+                  <div className="absolute inset-0" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}></div>
                   
                   {/* Content overlay */}
                   <div className="absolute inset-0 flex flex-col justify-between p-6">
@@ -84,7 +84,7 @@ const ServicesPage = () => {
                       
                       {/* Hover overlay with description */}
                       {hoveredService === service.id && (
-                        <div className="absolute inset-0 bg-[#25D366]/95 flex items-center justify-center p-6 transition-all duration-300">
+                        <div className="absolute inset-0 flex items-center justify-center p-6 transition-all duration-300" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}>>
                           <div className="text-center text-white">
                             <h3 className="text-2xl font-bold mb-4">
                               {service.title}
