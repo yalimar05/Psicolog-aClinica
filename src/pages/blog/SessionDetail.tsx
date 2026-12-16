@@ -112,7 +112,7 @@ const SessionDetail = () => {
           backgroundImage: `url('${session.image}')`
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-b from-[#25D366]/90 to-[#25D366]/80"></div>
+        <div className="absolute inset-0" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}></div>
         <div className="relative max-w-4xl mx-auto px-6 lg:px-12 text-center text-white">
           <span className="inline-block bg-white/20 backdrop-blur-sm text-white px-5 py-2 rounded-full text-sm font-semibold mb-6">
             {session.category}
