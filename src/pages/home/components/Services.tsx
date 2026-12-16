@@ -66,7 +66,7 @@ const Services = () => {
                 
                 {/* Overlay on hover */}
                 {hoveredService === service.id && (
-                  <div className="absolute inset-0 flex items-center justify-center p-6 transition-all duration-300" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}>>
+                  <div className="absolute inset-0 flex items-center justify-center p-6 transition-all duration-300" style={{background:'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}>
                     <div className="text-center text-white">
                       <p className="text-lg mb-4 leading-relaxed">
                         {service.description}
