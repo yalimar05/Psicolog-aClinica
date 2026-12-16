@@ -28,10 +28,10 @@ const BlogPage = () => {
       <WhatsAppButton />
       
       {/* Hero Section */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-[#678E2A]/10 to-[#AFAA2C]/10">
+      <section className="pt-24 pb-16 bg-gradient-to-br from-[#25D366]/10 to-[#AFAA2C]/10">
         <div className="max-w-6xl mx-auto px-6 lg:px-12">
           <div className="text-center">
-            <h1 className="text-4xl lg:text-5xl font-bold text-[#678E2A] mb-6">
+            <h1 className="text-4xl lg:text-5xl font-bold text-[#25D366] mb-6">
               Reflexiones sobre Salud Mental
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -60,7 +60,7 @@ const BlogPage = () => {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
                   <div className="absolute bottom-4 left-4 right-4">
-                    <span className="inline-block bg-white/90 backdrop-blur-sm text-[#678E2A] px-4 py-1.5 rounded-full text-sm font-semibold mb-3">
+                    <span className="inline-block bg-white/90 backdrop-blur-sm text-[#25D366] px-4 py-1.5 rounded-full text-sm font-semibold mb-3">
                       {session.category}
                     </span>
                     <h2 className="text-2xl font-bold text-white mb-2 line-clamp-2 group-hover:text-[#AFAA2C] transition-colors">
@@ -72,11 +72,11 @@ const BlogPage = () => {
                 <div className="p-6">
                   <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
                     <span className="flex items-center gap-1.5">
-                      <i className="ri-calendar-line text-[#678E2A]"></i>
+                      <i className="ri-calendar-line text-[#25D366]"></i>
                       {session.date}
                     </span>
                     <span className="flex items-center gap-1.5">
-                      <i className="ri-time-line text-[#678E2A]"></i>
+                      <i className="ri-time-line text-[#25D366]"></i>
                       {session.readTime}
                     </span>
                   </div>
@@ -85,7 +85,7 @@ const BlogPage = () => {
                     {session.excerpt}
                   </p>
                   
-                  <div className="flex items-center text-[#678E2A] font-semibold group-hover:gap-2 transition-all">
+                  <div className="flex items-center text-[#25D366] font-semibold group-hover:gap-2 transition-all">
                     Explorar tema
                     <i className="ri-arrow-right-line ml-1 group-hover:ml-0 group-hover:translate-x-1 transition-all"></i>
                   </div>
@@ -97,13 +97,13 @@ const BlogPage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-[#678E2A]/10 via-[#AFAA2C]/5 to-[#678E2A]/10">
+      <section className="py-20 bg-gradient-to-br from-[#25D366]/10 via-[#AFAA2C]/5 to-[#25D366]/10">
         <div className="max-w-4xl mx-auto px-6 lg:px-12 text-center">
           <div className="bg-white rounded-3xl shadow-xl p-10">
-            <div className="w-16 h-16 bg-[#678E2A]/10 rounded-full flex items-center justify-center mx-auto mb-6">
-              <i className="ri-heart-pulse-line text-3xl text-[#678E2A]"></i>
+            <div className="w-16 h-16 bg-[#25D366]/10 rounded-full flex items-center justify-center mx-auto mb-6">
+              <i className="ri-heart-pulse-line text-3xl text-[#25D366]"></i>
             </div>
-            <h2 className="text-3xl lg:text-4xl font-bold text-[#678E2A] mb-6">
+            <h2 className="text-3xl lg:text-4xl font-bold text-[#25D366] mb-6">
               ¿Te identificas con algún tema?
             </h2>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
@@ -112,7 +112,7 @@ const BlogPage = () => {
             </p>
             <button 
               onClick={() => navigate('/agenda-cita')}
-              className="bg-[#678E2A] text-white px-10 py-4 rounded-full text-lg font-semibold hover:bg-[#5a7a24] hover:shadow-lg transition-all duration-300 cursor-pointer whitespace-nowrap inline-flex items-center gap-2"
+              className="bg-[#25D366] text-white px-10 py-4 rounded-full text-lg font-semibold hover:bg-[#1EBE5D] hover:shadow-lg transition-all duration-300 cursor-pointer whitespace-nowrap inline-flex items-center gap-2"
             >
               <i className="ri-calendar-check-line text-xl"></i>
               Agenda tu Primera Sesión
