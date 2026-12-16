@@ -67,10 +67,10 @@ const AgendaCitaPage = () => {
       <WhatsAppButton />
       
       {/* Hero Section - Call to Action */}
-      <section className="pt-24 pb-16 bg-gradient-to-br from-[#678E2A]/10 to-white">
+       <section className="pt-24 pb-16 bg-gradient-to-br from-[#25D366]/10 to-white">
         <div className="max-w-6xl mx-auto px-6 lg:px-12">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-4xl lg:text-5xl font-bold text-[#678E2A] mb-6">
+            <h1 className="text-4xl lg:text-5xl font-bold text-[#25D366] mb-6">
               Tu Bienestar Emocional es Nuestra Prioridad
             </h1>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
@@ -80,19 +80,19 @@ const AgendaCitaPage = () => {
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <div className="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-lg shadow-[#AFAA2C]/20">
                 <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-shield-check-line text-[#678E2A] text-xl"></i>
+                  <i className="ri-shield-check-line text-[#25D366] text-xl"></i>
                 </div>
                 <span className="text-gray-700 font-medium">100% Confidencial</span>
               </div>
               <div className="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-lg shadow-[#AFAA2C]/20">
                 <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-heart-line text-[#678E2A] text-xl"></i>
+                  <i className="ri-heart-line text-[#25D366] text-xl"></i>
                 </div>
                 <span className="text-gray-700 font-medium">Espacio Seguro</span>
               </div>
               <div className="flex items-center gap-2 bg-white px-6 py-3 rounded-full shadow-lg shadow-[#AFAA2C]/20">
                 <div className="w-6 h-6 flex items-center justify-center">
-                  <i className="ri-user-heart-line text-[#678E2A] text-xl"></i>
+                  <i className="ri-user-heart-line text-[#25D366] text-xl"></i>
                 </div>
                 <span className="text-gray-700 font-medium">Atención Personalizada</span>
               </div>
@@ -105,7 +105,7 @@ const AgendaCitaPage = () => {
       <section className="py-16 bg-white">
         <div className="max-w-6xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-[#678E2A] mb-6">
+            <h2 className="text-3xl lg:text-4xl font-bold text-[#25D366] mb-6">
               Terapia Psicológica Sin Fronteras
             </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
@@ -116,13 +116,13 @@ const AgendaCitaPage = () => {
 
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             {/* Presencial México */}
-            <div className="bg-gradient-to-br from-[#678E2A]/5 to-white p-8 rounded-2xl shadow-lg shadow-[#AFAA2C]/10 border border-[#AFAA2C]/20">
+            <div className="bg-gradient-to-br from-[#25D366]/5 to-white p-8 rounded-2xl shadow-lg shadow-[#AFAA2C]/10 border border-[#AFAA2C]/20">
               <div className="flex items-center gap-4 mb-6">
-                <div className="w-16 h-16 bg-[#678E2A] rounded-full flex items-center justify-center">
+                <div className="w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center">
                   <i className="ri-map-pin-line text-white text-2xl"></i>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-[#678E2A]">Terapia Presencial</h3>
+                  <h3 className="text-2xl font-bold text-[#25D366]">Terapia Presencial</h3>
                   <p className="text-gray-600"> Ciudad de México </p>
                 </div>
               </div>
@@ -134,19 +134,19 @@ const AgendaCitaPage = () => {
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Consulta en persona</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Ambiente profesional y acogedor</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Ubicación accesible</span>
                 </div>
@@ -160,7 +160,7 @@ const AgendaCitaPage = () => {
                   <i className="ri-global-line text-white text-2xl"></i>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold text-[#678E2A]">Terapia Online</h3>
+                  <h3 className="text-2xl font-bold text-[#25D366]">Terapia Online</h3>
                   <p className="text-gray-600">Mundial</p>
                 </div>
               </div>
@@ -172,19 +172,19 @@ const AgendaCitaPage = () => {
               <div className="space-y-3">
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Sesiones por videollamada</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Flexibilidad de horarios</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <div className="w-5 h-5 flex items-center justify-center">
-                    <i className="ri-check-line text-[#678E2A] text-lg"></i>
+                    <i className="ri-check-line text-[#25D366] text-lg"></i>
                   </div>
                   <span className="text-gray-700">Desde la comodidad de tu hogar</span>
                 </div>
@@ -192,12 +192,12 @@ const AgendaCitaPage = () => {
             </div>
           </div>
 
-          <div className="text-center">
-            <div className="inline-flex items-center gap-2 bg-[#678E2A]/10 px-6 py-3 rounded-full">
+          <div className="text-center mt-12">
+               <div className="inline-flex items-center gap-2 bg-[#25D366]/10 px-6 py-3 rounded-full">
               <div className="w-6 h-6 flex items-center justify-center">
-                <i className="ri-time-line text-[#678E2A] text-xl"></i>
+                <i className="ri-time-line text-[#25D366] text-xl"></i>
               </div>
-              <span className="text-[#678E2A] font-semibold">
+              <span className="text-[#25D366] font-semibold">
                 Horarios flexibles adaptados a tu zona horaria
               </span>
             </div>
@@ -209,10 +209,10 @@ const AgendaCitaPage = () => {
       <section className="py-16 bg-gradient-to-br from-gray-50 to-white">
         <div className="max-w-6xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-[#678E2A] mb-6">
+            <h2 className="text-3xl lg:text-4xl font-bold text-[#25D366] mb-6">
               Agenda tu Primera Sesión
             </h2>
-            <p className="text-lg text-gray-700">
+      <p className="text-lg text-gray-700">
               Completa el formulario y nos pondremos en contacto contigo para confirmar 
               tu cita y resolver cualquier duda que tengas.
             </p>
