@@ -11,8 +11,8 @@ const Hero = () => {
             id="sobre-mi"
             className="relative min-h-screen flex items-start md:items-center justify-center overflow-hidden bg-[#0b3d22]"
         >
-            <div className="absolute inset-0 md:hidden" style={{backgroundImage:"url('/consultorio-terapia-movil.webp')", backgroundSize:'cover', backgroundPosition:'bottom'}} />
-            <div className="absolute inset-0 hidden md:block" style={{backgroundImage:"url('/consultorio-terapia.webp')", backgroundSize:'cover', backgroundPosition:'center'}} />
+            <img src="/consultorio-terapia-movil.webp" alt="" className="absolute inset-0 w-full h-full object-cover object-bottom md:hidden" />
+            <img src="/consultorio-terapia.webp" alt="" className="absolute inset-0 w-full h-full object-cover object-center hidden md:block" />
             <div className="absolute inset-0" style={{background:'linear-gradient(180deg, rgba(11,61,34,0.92) 0%, rgba(14,92,51,0.72) 38%, rgba(18,140,74,0.28) 68%, rgba(18,140,74,0.05) 100%)'}}></div>
 
             <div className="relative z-10 w-full px-6 lg:px-12 items-center">
