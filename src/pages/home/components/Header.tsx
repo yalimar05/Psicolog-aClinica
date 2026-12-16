@@ -46,7 +46,7 @@ const Header = () => {
     <header className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-lg z-50">
       <nav className="px-6 lg:px-12 py-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-1xl font-medium text-[#678E2A]  cursor-pointer flex items-center gap-2" onClick={() => navigate('/')}>
+          <h1 className="text-1xl font-medium text-[#25D366]  cursor-pointer flex items-center gap-2" onClick={() => navigate('/')}>
                       <img src='/YalimarLogo.png' alt="LogoYalimarRuiz" className="h-10 cursor-pointer w-35" onClick={() => navigate('/')} />
 
             Yalimar Ruiz
@@ -56,7 +56,7 @@ const Header = () => {
           <div className="hidden md:flex items-center space-x-8">
             <button 
               onClick={handleAboutClick}
-              className="text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer whitespace-nowrap"
+              className="text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer whitespace-nowrap"
             >
               Sobre Mí
             </button>
@@ -65,7 +65,7 @@ const Header = () => {
             <div className="relative">
               <button 
                 onClick={() => setIsServicesOpen(!isServicesOpen)}
-                className="text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer whitespace-nowrap flex items-center gap-1"
+                className="text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer whitespace-nowrap flex items-center gap-1"
               >
                 Servicios
                 <div className="w-4 h-4 flex items-center justify-center">
@@ -79,7 +79,7 @@ const Header = () => {
                     <button
                       key={service.id}
                       onClick={() => handleServiceClick(service.route)}
-                      className="w-full text-left px-4 py-3 text-gray-700 hover:bg-[#678E2A]/10 hover:text-[#678E2A] transition-colors cursor-pointer"
+                      className="w-full text-left px-4 py-3 text-gray-700 hover:bg-[#25D366]/10 hover:text-[#25D366] transition-colors cursor-pointer"
                     >
                       {service.title}
                     </button>
@@ -90,13 +90,13 @@ const Header = () => {
             
             <button 
               onClick={handleBlogClick}
-              className="text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer whitespace-nowrap"
+               className="text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer whitespace-nowrap"
             >
               Blog
             </button>
             <button 
               onClick={handleAgendaClick}
-              className="bg-[#678E2A] text-white px-6 py-2 rounded-full hover:bg-[#5a7a24] transition-colors cursor-pointer whitespace-nowrap"
+              className="bg-[#25D366] text-white px-6 py-2 rounded-full hover:bg-[#1EBE5D] transition-colors cursor-pointer whitespace-nowrap"
             >
               Agenda tu Cita
             </button>
@@ -121,7 +121,7 @@ const Header = () => {
                 onClick={() => scrollToSection('sobre-mi')
                   
                 }
-                className="block w-full text-left text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer"
+                className="block w-full text-left text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer"
               >
                 Sobre Mí
               </button>
@@ -130,7 +130,7 @@ const Header = () => {
               <div>
                 <button 
                   onClick={() => setIsServicesOpen(!isServicesOpen)}
-                  className="flex items-center justify-between w-full text-left text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer"
+                  className="flex items-center justify-between w-full text-left text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer"
                 >
                   Servicios
                   <div className="w-4 h-4 flex items-center justify-center">
@@ -143,7 +143,7 @@ const Header = () => {
                       <button
                         key={service.id}
                         onClick={() => handleServiceClick(service.route)}
-                        className="block w-full text-left text-gray-600 hover:text-[#678E2A] py-2 transition-colors cursor-pointer"
+                  className="block w-full text-left text-gray-600 hover:text-[#25D366] py-2 transition-colors cursor-pointer"
                       >
                         {service.title}
                       </button>
@@ -154,13 +154,13 @@ const Header = () => {
               
               <button 
                 onClick={handleBlogClick}
-                className="block w-full text-left text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer"
+                className="block w-full text-left text-gray-700 hover:text-[#25D366] font-medium transition-colors cursor-pointer"
               >
                 Blog
               </button>
               <button 
                 onClick={handleAgendaClick}
-                className="block w-full text-left bg-[#678E2A] text-white px-6 py-2 rounded-full hover:bg-[#5a7a24] transition-colors cursor-pointer"
+                className="block w-full text-left bg-[#25D366] text-white px-6 py-2 rounded-full hover:bg-[#1EBE5D] transition-colors cursor-pointer"
               >
                 Agenda tu Cita
               </button>
