@@ -46,7 +46,7 @@ const Header = () => {
     <header className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-lg z-50">
       <nav className="px-6 lg:px-12 py-4">
         <div className="flex items-center justify-between">
-          <h1 className="text-1xl font-medium text-[#25D366]  cursor-pointer flex items-center gap-2" onClick={() => navigate('/')}>
+          <h1 className="text-1xl font-medium text-[#128C4A]  cursor-pointer flex items-center gap-2" onClick={() => navigate('/')}>
                       <img src='/YalimarLogo.png' alt="LogoYalimarRuiz" className="h-10 cursor-pointer w-35" onClick={() => navigate('/')} />
 
             Yalimar Ruiz
