@@ -35,6 +35,7 @@ const Services = () => {
   };
 
   return (
+    <>
     <section id="servicios" className="py-20 bg-gray-50">
       <div className="max-w-6xl mx-auto px-6 lg:px-12">
         <div className="text-center mb-16">
@@ -92,7 +93,44 @@ const Services = () => {
         </div>
       </div>
     </section>
+      <PeritajeSection/>
+    </>
   );
 };
 
 export default Services;
+
+function PeritajeSection() {
+return (
+<section id="peritaje" className="py-20 bg-white">
+<div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div className="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<img
+src="/peritaje-psicologico-forense.webp"
+alt="Peritaje psicológico forense"
+className="w-full h-auto object-cover rounded-2xl"
+/>
+</div>
+<div>
+<h2 className="text-4xl font-bold mb-6" style={{ color: '#128C4A' }}>
+Peritaje psicológico forense
+</h2>
+<p className="text-lg text-gray-600 leading-relaxed text-justify mb-8">
+Ofrezco peritaje psicológico forense para procesos judiciales en Ciudad de México y Estado de México, en temas de familia, custodia, daño moral, laboral y penal. Realizo evaluaciones personalizadas, adaptadas a cada caso, con rigor técnico y ético, y elaboro dictámenes claros y fundamentados que apoyan la toma de decisiones en el ámbito legal. Cuento con formación especializada en psicología forense y con credenciales profesionales en México. Para mí es importante cuidar siempre la confidencialidad y el respeto por cada persona evaluada.
+</p>
+<a
+href="https://wa.me/5554667208?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20terapia%20psicol%C3%B3gica.&lang=es"
+target="_blank"
+rel="noopener noreferrer"
+className="inline-block px-8 py-3 rounded-full font-semibold text-white transition-colors hover:opacity-90"
+style={{ backgroundColor: '#25D366' }}
+>
+Solicitar información
+</a>
+</div>
+</div>
+</div>
+</section>
+);
+}
