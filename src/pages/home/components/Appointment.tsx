@@ -73,7 +73,7 @@ const Appointment = () => {
             </div>
           </div>
 
-          {/* Formulario de cita */}
+          {/* Ubicación y horarios */} <div className="bg-white rounded-2xl p-8 shadow-sm" style={{border: '1px solid #e5e7eb'}}> <div className="flex items-center mb-6"> <div className="w-12 h-12 rounded-full flex items-center justify-center mr-4" style={{backgroundColor: '#128C4A'}}> <div className="w-6 h-6 flex items-center justify-center"> <i className="ri-map-pin-line text-white text-lg"></i> </div> </div> <h4 className="text-2xl font-bold" style={{color: '#128C4A'}}>Ubicación y horarios</h4> </div> <div className="space-y-4 text-gray-600"> <p><i className="ri-map-pin-line mr-2" style={{color: '#128C4A'}}></i>Consultorio: Luz Saviñón 1146, Narvarte Poniente, Benito Juárez, CP 03020, Ciudad de México</p> <p><i className="ri-time-line mr-2" style={{color: '#128C4A'}}></i>Horario: Todos los días de 10:00 a 21:00</p> <p><i className="ri-vidicon-line mr-2" style={{color: '#128C4A'}}></i>También terapia online en español, estés donde estés.</p> </div> <a href="https://www.google.com/maps/search/?api=1&query=Luz+Savi%C3%B1%C3%B3n+1146%2C+Narvarte+Poniente%2C+Benito+Ju%C3%A1rez%2C+CP+03020%2C+Ciudad+de+M%C3%A9xico" target="_blank" rel="noopener noreferrer" className="inline-block mt-6 px-6 py-3 rounded-full text-white font-semibold" style={{backgroundColor: '#25D366'}}>Cómo llegar</a> </div> {/* Formulario de cita */}
           <div className="bg-white rounded-2xl ">
             
 <div id="calendario-reserva" className="w-full">
