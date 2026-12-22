@@ -101,38 +101,55 @@ const Services = () => {
 export default Services;
 
 function PeritajeSection() {
+  const [hoveredPeritaje, setHoveredPeritaje] = useState(false);
+  const [selectedPeritaje, setSelectedPeritaje] = useState(false);
+  const showPeritajeDescription = hoveredPeritaje || selectedPeritaje;
+
   return (
     <section id="peritaje" className="py-20 bg-gray-50">
       <div className="max-w-6xl mx-auto px-6 lg:px-12">
         <div
-          className="relative bg-white rounded-xl overflow-hidden max-w-2xl mx-auto"
+          className="relative bg-white rounded-xl overflow-hidden cursor-pointer transform transition-all duration-300 hover:scale-105 max-w-2xl mx-auto"
           style={{boxShadow: '0 10px 25px rgba(175, 170, 44, 0.15)'}}
+          onMouseEnter={() => setHoveredPeritaje(true)}
+          onMouseLeave={() => setHoveredPeritaje(false)}
+          onClick={() => setSelectedPeritaje((selected) => !selected)}
         >
-          <div className="relative h-64">
+          <div className="relative">
             <img
               src="/peritaje-psicologico-forense.webp"
               alt="Peritaje psicológico forense"
-              className="w-full h-full object-cover"
+              className="absolute inset-0 w-full h-full object-cover"
             />
+            {showPeritajeDescription ? (
+              <div
+                className="relative flex items-center justify-center p-6 transition-all duration-300 min-h-64"
+                style={{background: 'linear-gradient(160deg, rgba(11,61,34,0.88), rgba(14,92,51,0.85) 60%, rgba(18,140,74,0.82))'}}
+              >
+                <div className="text-center text-white">
+                  <p className="text-lg mb-4 leading-relaxed">
+                    Ofrezco peritaje psicológico forense para procesos judiciales en Ciudad de México y Estado de México, en temas de familia, custodia, daño moral, laboral y penal. Realizo evaluaciones personalizadas, adaptadas a cada caso, con rigor técnico y ético, y elaboro dictámenes claros y fundamentados que apoyan la toma de decisiones en el ámbito legal. Cuento con formación especializada en psicología forense y con credenciales profesionales en México. Para mí es importante cuidar siempre la confidencialidad y el respeto por cada persona evaluada.
+                  </p>
+                  <a
+                    href="https://wa.me/5554667208?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20terapia%20psicol%C3%B3gica.&lang=es"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block px-8 py-3 rounded-full font-semibold text-white transition-colors hover:opacity-90"
+                    style={{backgroundColor: '#25D366'}}
+                    onClick={(event) => event.stopPropagation()}
+                  >
+                    Solicitar información
+                  </a>
+                </div>
+              </div>
+            ) : (
+              <div className="relative h-64" />
+            )}
           </div>
           <div className="p-6">
             <h2 className="text-2xl font-bold text-gray-800 text-center">
               Peritaje psicológico forense
             </h2>
-            <p className="text-lg text-gray-600 leading-relaxed text-justify mt-4 mb-8">
-              Ofrezco peritaje psicológico forense para procesos judiciales en Ciudad de México y Estado de México, en temas de familia, custodia, daño moral, laboral y penal. Realizo evaluaciones personalizadas, adaptadas a cada caso, con rigor técnico y ético, y elaboro dictámenes claros y fundamentados que apoyan la toma de decisiones en el ámbito legal. Cuento con formación especializada en psicología forense y con credenciales profesionales en México. Para mí es importante cuidar siempre la confidencialidad y el respeto por cada persona evaluada.
-            </p>
-            <div className="text-center">
-              <a
-                href="https://wa.me/5554667208?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20terapia%20psicol%C3%B3gica.&lang=es"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block px-8 py-3 rounded-full font-semibold text-white transition-colors hover:opacity-90"
-                style={{backgroundColor: '#25D366'}}
-              >
-                Solicitar información
-              </a>
-            </div>
           </div>
         </div>
       </div>
