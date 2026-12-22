@@ -37,24 +37,24 @@ const About = () => {
               <p className="text-xl font-medium mb-6" style={{color: '#128C4A'}}>
                 Psicóloga Clínica
               </p>
-              
+
               <div className="prose prose-lg text-gray-600">
+                <p className="mb-6 text-justify">
+                  Hola, soy psicologa clínica con especialización en evaluación y diagnostico de la personalidad. Mi experiencia se centra en el abordaje terapéutico de la depresión, ansiedad, autoestima y tipos de apego.
+                </p>
 
                 <p className="mb-6 text-justify">
-Hola, soy psicologa clínica con especialización en evaluación y diagnostico de la personalidad. Mi experiencia se centra en el abordaje terapéutico de la depresión, ansiedad, autoestima y tipos de apego.
-                </p>
-                
-                <p className="mb-6 text-justify">
-Mi intención es acompañarte y brindarte un espacio seguro a lo largo de tu proceso. En nuestras sesiones lograremos identificar síntomas, ideas y conductas que necesiten ser reestructuradas para generar nuevas habilidades de afrontamiento para lograr tu bienestar.
-Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a procesar lo que sientes 
+                  Mi intención es acompañarte y brindarte un espacio seguro a lo largo de tu proceso. En nuestras sesiones lograremos identificar síntomas, ideas y conductas que necesiten ser reestructuradas para generar nuevas habilidades de afrontamiento para lograr tu bienestar.
+                  Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a procesar lo que sientes
 
                 </p>
               </div>
             </div>
+          </div>
 
             {/* Educación y certificaciones */}
             <div className="space-y-6">
-
+              
               {/* Especialidades */}
               <div>
                 <h5 className="text-lg font-semibold text-gray-800 mb-4">Especialidades</h5>
@@ -75,6 +75,26 @@ Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a 
                       {specialty}
                     </span>
                   ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Formación y credenciales */}
+            <div>
+              <h5 className="text-2xl font-bold text-gray-800 mb-2">Formación y credenciales</h5>
+              <p className="text-base font-medium mb-4" style={{color: '#128C4A'}}>Credenciales profesionales</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="bg-white rounded-xl p-5 shadow-lg border-t-4" style={{borderTopColor: '#128C4A'}}>
+                  <p className="font-bold" style={{color: '#128C4A'}}>México</p>
+                  <p className="mt-2 font-semibold text-gray-800">Licenciada en Psicología Clínica</p>
+                  <p className="mt-4 text-sm text-gray-600">Cédula profesional</p>
+                  <p className="text-lg font-bold text-gray-800">15918286</p>
+                </div>
+                <div className="bg-white rounded-xl p-5 shadow-lg border-t-4" style={{borderTopColor: '#128C4A'}}>
+                  <p className="font-bold" style={{color: '#128C4A'}}>Ecuador</p>
+                  <p className="mt-2 font-semibold text-gray-800">Licenciada en Psicología Clínica</p>
+                  <p className="mt-4 text-sm text-gray-600">Registro SENESCYT</p>
+                  <p className="text-lg font-bold text-gray-800">8622186503</p>
                 </div>
               </div>
             </div>
