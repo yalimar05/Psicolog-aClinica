@@ -11,4 +11,4 @@ Allow: /blog/peso-emocional-cuidador
 Allow: /blog/miedo-abandono-decisiones
 Disallow: /agenda-cita
 
-Sitemap: https://saludmentalypsicologia.net/sitemap.xml
+Sitemap: https://www.saludmentalypsicologia.com/sitemap.xml
