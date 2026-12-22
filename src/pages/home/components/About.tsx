@@ -37,18 +37,19 @@ const About = () => {
               <p className="text-xl font-medium mb-6" style={{color: '#128C4A'}}>
                 Psicóloga Clínica
               </p>
+            </div>
 
-              <div className="prose prose-lg text-gray-600">
-                <p className="mb-6 text-justify">
-                  Hola, soy psicologa clínica con especialización en evaluación y diagnostico de la personalidad. Mi experiencia se centra en el abordaje terapéutico de la depresión, ansiedad, autoestima y tipos de apego.
-                </p>
+            <div className="prose prose-lg text-gray-600">
 
-                <p className="mb-6 text-justify">
-                  Mi intención es acompañarte y brindarte un espacio seguro a lo largo de tu proceso. En nuestras sesiones lograremos identificar síntomas, ideas y conductas que necesiten ser reestructuradas para generar nuevas habilidades de afrontamiento para lograr tu bienestar.
-                  Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a procesar lo que sientes
+              <p className="mb-6 text-justify">
+                Hola, soy psicologa clínica con especialización en evaluación y diagnostico de la personalidad. Mi experiencia se centra en el abordaje terapéutico de la depresión, ansiedad, autoestima y tipos de apego.
+              </p>
 
-                </p>
-              </div>
+              <p className="mb-6 text-justify">
+                Mi intención es acompañarte y brindarte un espacio seguro a lo largo de tu proceso. En nuestras sesiones lograremos identificar síntomas, ideas y conductas que necesiten ser reestructuradas para generar nuevas habilidades de afrontamiento para lograr tu bienestar.
+                Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a procesar lo que sientes
+
+              </p>
             </div>
           </div>
 
