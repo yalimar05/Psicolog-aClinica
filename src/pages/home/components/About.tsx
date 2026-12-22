@@ -65,7 +65,7 @@ const About = () => {
                     'Conflictos Familiares', 
                     'Autoestima',
                     'Gestión del Estrés',
-                    'Duelo y Pérdida'
+                    'Duelo y Pérdida', 'Enfoque cognitivo-conductual'
                   ].map((specialty, index) => (
                     <span 
                       key={index}
