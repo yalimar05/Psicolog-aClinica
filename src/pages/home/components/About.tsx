@@ -51,8 +51,7 @@ const About = () => {
 
               </p>
             </div>
-          </div>
-
+          
             {/* Educación y certificaciones */}
             <div className="space-y-6">
               
