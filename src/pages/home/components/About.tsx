@@ -41,11 +41,11 @@ const About = () => {
 
             <div className="prose prose-lg text-gray-600">
 
-              <p className="mb-6 text-justify">
+              <p className="mb-6 text-left">
                 Hola, soy psicologa clínica con especialización en evaluación y diagnostico de la personalidad. Mi experiencia se centra en el abordaje terapéutico de la depresión, ansiedad, autoestima y tipos de apego.
               </p>
 
-              <p className="mb-6 text-justify">
+              <p className="mb-6 text-left">
                 Mi intención es acompañarte y brindarte un espacio seguro a lo largo de tu proceso. En nuestras sesiones lograremos identificar síntomas, ideas y conductas que necesiten ser reestructuradas para generar nuevas habilidades de afrontamiento para lograr tu bienestar.
                 Todos atravesamos momentos difíciles y hablar con un profesional te ayudará a procesar lo que sientes
 
