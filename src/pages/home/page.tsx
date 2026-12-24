@@ -3,6 +3,7 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import Appointment from './components/Appointment';
 import About from './components/About';
+import Testimonials from './components/Testimonials';
 import Footer from './components/Footer';
 import WhatsAppButton from '../../components/base/WhatsAppButton';
 
@@ -14,6 +15,7 @@ const HomePage = () => {
       <Services />
       <Appointment />
       <About />
+      <Testimonials />
       <Footer />
       <WhatsAppButton />
     </div>
