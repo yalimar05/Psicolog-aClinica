@@ -96,6 +96,11 @@ const About = () => {
                   <p className="mt-4 text-sm text-gray-600">Registro SENESCYT</p>
                   <p className="text-lg font-bold text-gray-800">8622186503</p>
                 </div>
+               <div className="bg-white rounded-xl p-5 shadow-lg border-t-4" style={{borderTopColor: '#128C4A'}}>
+                  <p className="font-bold" style={{color: '#128C4A'}}>Venezuela</p>
+                 <p className="mt-2 font-semibold text-gray-800">Licenciada en Psicología Clínica</p>
+                 <p className="mt-4 text-sm text-gray-600">Registro FPV 13.303 — Federación de Psicólogos de Venezuela</p>
+                </div>
               </div>
             </div>
 
